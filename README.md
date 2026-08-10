@@ -13,7 +13,7 @@ Stores e-commerce data (go to [sql_models.py](./db/sql_models.py) for detailed s
 
 Ensure git is installed on your system. Then, open terminal and enter:
 ```
-git clone https://github.com/abhash-rai/E-Commerce-LLM-Based-Recommendation-System.git
+git clone https://github.com/vijay-21-natarajan/E-Commerce_LLM.git
 ```
 
 Open project directory:
